@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Disable HDR for YouTube",
+  "version": "1.0.0",
+  "description": "Stops YouTube from playing HDR video, so it doesn't blast your screen brightness. Click the toolbar button to toggle.",
+  "permissions": ["scripting", "storage"],
+  "host_permissions": ["*://*.youtube.com/*", "*://*.youtube-nocookie.com/*"],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "action": {
+    "default_icon": "icons/hdr-blocked.svg",
+    "default_title": "Disable HDR for YouTube"
+  },
+  "icons": {
+    "48": "icons/hdr-blocked.svg",
+    "96": "icons/hdr-blocked.svg"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "youtube-disable-hdr@danifr",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  }
+}
