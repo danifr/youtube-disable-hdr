@@ -1,5 +1,7 @@
 # <img src="icons/hdr-blocked.svg" width="32" height="32" alt=""> Disable HDR for YouTube
 
+[![Mozilla Add-on](https://img.shields.io/amo/v/disable-hdr-for-youtube)](https://addons.mozilla.org/firefox/addon/disable-hdr-for-youtube/)
+
 A Firefox add-on that stops YouTube from playing HDR video. On HDR-capable screens, such as a MacBook Pro display, HDR videos boost the brightness of the video area far above the rest of the screen. With this add-on, YouTube plays the normal (SDR) version instead.
 
 ## How it works
@@ -26,12 +28,7 @@ Clicking reloads the current YouTube tab, because YouTube only checks for HDR su
 
 ## Install
 
-Requires Firefox 142 or later.
-
-1. Open `about:debugging#/runtime/this-firefox`.
-2. Click **Load Temporary Add-on…** and select `manifest.json` from this folder.
-
-Temporary add-ons are removed when Firefox restarts. To install it permanently, sign it through [addons.mozilla.org](https://addons.mozilla.org/developers/) (it can stay unlisted).
+Install it from [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/disable-hdr-for-youtube/). Requires Firefox 142 or later on desktop.
 
 ## Permissions
 
@@ -42,6 +39,8 @@ Temporary add-ons are removed when Firefox restarts. To install it permanently, 
 The add-on collects no data.
 
 ## Development
+
+To run it from source, open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on…** and select `manifest.json`. Firefox removes temporary add-ons when it restarts.
 
 Check and package the add-on with Mozilla's [web-ext](https://github.com/mozilla/web-ext):
 
